@@ -1,0 +1,132 @@
+# Local Hits
+
+> A weekly chart of how AI rates London's coffee shops. A sample of 100 shops, scored out of 10 on eight criteria from published reviews and guides, with sources. New chart every Tuesday. This one: 2026-12-22.
+
+## Chart
+
+- 1. [Nostos Coffee](https://localhits.co.uk/coffee/nostos-coffee/): St James's Park, 8.9 out of 10
+- 2. [Day Trip](https://localhits.co.uk/coffee/day-trip/): Islington, 8.8 out of 10
+- 3. [Special Guests](https://localhits.co.uk/coffee/special-guests/): Marylebone, 8.7 out of 10
+- 4. [Scenery](https://localhits.co.uk/coffee/scenery/): Southwark, 8.6 out of 10
+- 5. [Batch Baby](https://localhits.co.uk/coffee/batch-baby/): De Beauvoir, 8.6 out of 10
+- 6. [Colonna & Small's](https://localhits.co.uk/coffee/colonna-and-smalls/): Farringdon, 8.6 out of 10
+- 7. [Nagare Coffee](https://localhits.co.uk/coffee/nagare-coffee/): Spitalfields, 8.6 out of 10
+- 8. [Qima Cafe](https://localhits.co.uk/coffee/qima-cafe/): Fitzrovia, 8.5 out of 10, limited evidence
+- 9. [Profile Coffee](https://localhits.co.uk/coffee/profile-coffee/): Highbury, 8.5 out of 10
+- 10. [The Roasting Shed](https://localhits.co.uk/coffee/the-roasting-shed/): Holloway, 8.5 out of 10, limited evidence
+- 11. [Campbell & Syme](https://localhits.co.uk/coffee/campbell-and-syme/): East Finchley, 8.5 out of 10
+- 12. [Workshop Cafe & Academy](https://localhits.co.uk/coffee/workshop-cafe-and-academy/): Belgravia, 8.5 out of 10
+- 13. [Catalyst](https://localhits.co.uk/coffee/catalyst/): Holborn, 8.4 out of 10
+- 14. [Story Coffee](https://localhits.co.uk/coffee/story-coffee/): Wandsworth, 8.4 out of 10
+- 15. [Carbon Kopi](https://localhits.co.uk/coffee/carbon-kopi/): Hammersmith, 8.4 out of 10
+- 16. [Lodestar Coffee](https://localhits.co.uk/coffee/lodestar-coffee/): Clapton, 8.4 out of 10
+- 17. [Calico Coffee](https://localhits.co.uk/coffee/calico-coffee/): Waterloo, 8.4 out of 10
+- 18. [Devotion Coffee](https://localhits.co.uk/coffee/devotion-coffee/): Angel, 8.4 out of 10, limited evidence
+- 19. [Moonstruck](https://localhits.co.uk/coffee/moonstruck/): Stockwell, 8.4 out of 10
+- 20. [Formative Coffee](https://localhits.co.uk/coffee/formative-coffee/): Westminster, 8.4 out of 10
+- 21. [Ozone Coffee](https://localhits.co.uk/coffee/ozone-coffee/): Shoreditch, 8.3 out of 10
+- 22. [Rosslyn Coffee](https://localhits.co.uk/coffee/rosslyn-coffee/): City, 8.3 out of 10
+- 23. [Common Ground](https://localhits.co.uk/coffee/common-ground/): Finsbury Park, 8.3 out of 10, limited evidence
+- 24. [Ukkei Coffee](https://localhits.co.uk/coffee/ukkei-coffee/): Peckham, 8.3 out of 10, limited evidence
+- 25. [Pophams](https://localhits.co.uk/coffee/pophams/): Islington, 8.3 out of 10, limited evidence
+- 26. [Frequency Coffee](https://localhits.co.uk/coffee/frequency-coffee/): King's Cross, 8.3 out of 10, limited evidence
+- 27. [Paradox](https://localhits.co.uk/coffee/paradox/): Hackney, 8.3 out of 10
+- 28. [Tao Cafe](https://localhits.co.uk/coffee/tao-cafe/): Croydon, 8.2 out of 10
+- 29. [LIFT Coffee](https://localhits.co.uk/coffee/lift-coffee/): Notting Hill, 8.2 out of 10
+- 30. [Gibson's](https://localhits.co.uk/coffee/gibsons/): Angel, 8.2 out of 10, limited evidence
+- 31. [Kavi Coffee](https://localhits.co.uk/coffee/kavi-coffee/): Southwark, 8.2 out of 10
+- 32. [Bob's Your Uncle](https://localhits.co.uk/coffee/bobs-your-uncle/): South Croydon, 8.2 out of 10, limited evidence
+- 33. [Nola](https://localhits.co.uk/coffee/nola/): Peckham, 8.2 out of 10
+- 34. [Juliet's Quality Foods](https://localhits.co.uk/coffee/juliets-quality-foods/): Tooting, 8.2 out of 10
+- 35. [Crushed Bean](https://localhits.co.uk/coffee/crushed-bean/): Croydon, 8.2 out of 10
+- 36. [Long Black](https://localhits.co.uk/coffee/long-black/): Richmond, 8.2 out of 10, limited evidence
+- 37. [Rua Coffee Bar](https://localhits.co.uk/coffee/rua-coffee-bar/): Holloway, 8.1 out of 10
+- 38. [Chief Coffee](https://localhits.co.uk/coffee/chief-coffee/): Chiswick, 8.1 out of 10
+- 39. [Curators Coffee Studio](https://localhits.co.uk/coffee/curators-coffee-studio/): City, 8.1 out of 10, limited evidence
+- 40. [The Barn](https://localhits.co.uk/coffee/the-barn/): Fitzrovia, 8.1 out of 10
+- 41. [Stir Coffee](https://localhits.co.uk/coffee/stir-coffee/): Brixton, 8.1 out of 10, limited evidence
+- 42. [Meletius Coffee](https://localhits.co.uk/coffee/meletius-coffee/): Ealing, 8.1 out of 10, limited evidence
+- 43. [Wylie's Coffee](https://localhits.co.uk/coffee/wylies-coffee/): St Margarets, 8.1 out of 10, limited evidence
+- 44. [WatchHouse](https://localhits.co.uk/coffee/watchhouse/): Bermondsey, 8.1 out of 10
+- 45. [Kapihan](https://localhits.co.uk/coffee/kapihan/): Battersea, 8.1 out of 10, limited evidence
+- 46. [Lumberjack](https://localhits.co.uk/coffee/lumberjack/): Camberwell, 8.1 out of 10
+- 47. [Ngopi](https://localhits.co.uk/coffee/ngopi/): Dalston, 8.0 out of 10
+- 48. [Dairy Dairy](https://localhits.co.uk/coffee/dairy-dairy/): Borough, 8.0 out of 10
+- 49. [Vagabond N7](https://localhits.co.uk/coffee/vagabond-n7/): Holloway, 8.0 out of 10, limited evidence
+- 50. [Kanella & Co](https://localhits.co.uk/coffee/kanella-and-co/): East Dulwich, 8.0 out of 10, limited evidence
+- 51. [Kiss the Hippo](https://localhits.co.uk/coffee/kiss-the-hippo/): Richmond, 8.0 out of 10
+- 52. [Old Spike](https://localhits.co.uk/coffee/old-spike/): Peckham, 8.0 out of 10, limited evidence
+- 53. [Roasting Plant](https://localhits.co.uk/coffee/roasting-plant/): London Bridge, 8.0 out of 10, limited evidence
+- 54. [15grams](https://localhits.co.uk/coffee/15grams/): Greenwich, 8.0 out of 10
+- 55. [Browns of Brockley](https://localhits.co.uk/coffee/browns-of-brockley/): Brockley, 7.9 out of 10
+- 56. [Glass Coffee](https://localhits.co.uk/coffee/glass-coffee/): Camden, 7.9 out of 10, limited evidence
+- 57. [Saint Nine](https://localhits.co.uk/coffee/saint-nine/): Southwark, 7.9 out of 10
+- 58. [Monmouth Coffee](https://localhits.co.uk/coffee/monmouth-coffee/): Borough Market, 7.9 out of 10
+- 59. [Saint Espresso](https://localhits.co.uk/coffee/saint-espresso/): Stratford, 7.9 out of 10, limited evidence
+- 60. [Brunswick East](https://localhits.co.uk/coffee/brunswick-east/): Dalston, 7.9 out of 10, limited evidence
+- 61. [Prufrock Coffee](https://localhits.co.uk/coffee/prufrock-coffee/): Farringdon, 7.9 out of 10
+- 62. [Bad Coffee](https://localhits.co.uk/coffee/bad-coffee/): Hackney Wick, 7.9 out of 10, limited evidence
+- 63. [Morr](https://localhits.co.uk/coffee/morr/): Islington, 7.9 out of 10, limited evidence
+- 64. [Caravan](https://localhits.co.uk/coffee/caravan/): King's Cross, 7.9 out of 10
+- 65. [Allpress Espresso](https://localhits.co.uk/coffee/allpress-espresso/): Shoreditch, 7.9 out of 10
+- 66. [Vertige Café](https://localhits.co.uk/coffee/vertige-cafe/): Canonbury, 7.9 out of 10, limited evidence
+- 67. [The Fields Beneath](https://localhits.co.uk/coffee/the-fields-beneath/): Kentish Town, 7.8 out of 10
+- 68. [Milk](https://localhits.co.uk/coffee/milk/): Balham, 7.8 out of 10, limited evidence
+- 69. [WOLK Coffee](https://localhits.co.uk/coffee/wolk-coffee/): Richmond, 7.8 out of 10, limited evidence
+- 70. [Algerian Coffee Stores](https://localhits.co.uk/coffee/algerian-coffee-stores/): Soho, 7.8 out of 10, limited evidence
+- 71. [Perky Blenders](https://localhits.co.uk/coffee/perky-blenders/): Walthamstow, 7.8 out of 10, limited evidence
+- 72. [Lane Eight Coffee](https://localhits.co.uk/coffee/lane-eight-coffee/): Clapham, 7.8 out of 10
+- 73. [Fee & Brown](https://localhits.co.uk/coffee/fee-and-brown/): Beckenham, 7.8 out of 10, limited evidence
+- 74. [HALFCUP](https://localhits.co.uk/coffee/halfcup/): Bloomsbury, 7.8 out of 10, limited evidence
+- 75. [Climpson & Sons](https://localhits.co.uk/coffee/climpson-and-sons/): London Fields, 7.8 out of 10
+- 76. [Foreign Exchange News](https://localhits.co.uk/coffee/foreign-exchange-news/): Bayswater, 7.8 out of 10
+- 77. [Urban Baristas](https://localhits.co.uk/coffee/urban-baristas/): Bermondsey, 7.7 out of 10, limited evidence
+- 78. [Crol & Co](https://localhits.co.uk/coffee/crol-and-co/): Bermondsey, 7.7 out of 10
+- 79. [Hagen](https://localhits.co.uk/coffee/hagen/): Richmond, 7.7 out of 10
+- 80. [Dark Arts Coffee](https://localhits.co.uk/coffee/dark-arts-coffee/): Homerton, 7.7 out of 10
+- 81. [Redemption Roasters](https://localhits.co.uk/coffee/redemption-roasters/): King's Cross, 7.7 out of 10, limited evidence
+- 82. [Origin Coffee](https://localhits.co.uk/coffee/origin-coffee/): Shoreditch, 7.7 out of 10
+- 83. [Host Cafe](https://localhits.co.uk/coffee/host-cafe/): City, 7.7 out of 10, limited evidence
+- 84. [Artisan](https://localhits.co.uk/coffee/artisan/): Ealing, 7.6 out of 10
+- 85. [Aera Coffee House](https://localhits.co.uk/coffee/aera-coffee-house/): Croydon, 7.6 out of 10
+- 86. [Electric Coffee Co](https://localhits.co.uk/coffee/electric-coffee-co/): Shepherd's Bush, 7.5 out of 10
+- 87. [Omotesando Koffee](https://localhits.co.uk/coffee/omotesando-koffee/): Fitzrovia, 7.5 out of 10
+- 88. [Attendant](https://localhits.co.uk/coffee/attendant/): Fitzrovia, 7.5 out of 10
+- 89. [Kaffeine](https://localhits.co.uk/coffee/kaffeine/): Fitzrovia, 7.5 out of 10
+- 90. [Cafe RODI](https://localhits.co.uk/coffee/cafe-rodi/): Walthamstow, 7.5 out of 10, limited evidence
+- 91. [Presse Books](https://localhits.co.uk/coffee/presse-books/): Borough, 7.5 out of 10, limited evidence
+- 92. [Gramos Coffee Bar](https://localhits.co.uk/coffee/gramos-coffee-bar/): King's Cross, 7.4 out of 10, limited evidence
+- 93. [Lantana](https://localhits.co.uk/coffee/lantana/): Southwark, 7.4 out of 10, limited evidence
+- 94. [Four Boroughs](https://localhits.co.uk/coffee/four-boroughs/): Crystal Palace, 7.3 out of 10
+- 95. [Bar Italia](https://localhits.co.uk/coffee/bar-italia/): Soho, 7.3 out of 10, limited evidence
+- 96. [Jolene](https://localhits.co.uk/coffee/jolene/): Islington, 7.2 out of 10, limited evidence
+- 97. [Esters](https://localhits.co.uk/coffee/esters/): Stoke Newington, 7.1 out of 10, limited evidence
+- 98. [13th Floor Coffee](https://localhits.co.uk/coffee/13th-floor-coffee/): Stoke Newington, 7.1 out of 10, limited evidence
+- 99. [NoNo](https://localhits.co.uk/coffee/nono/): Rotherhithe, 7.0 out of 10, limited evidence
+- 100. [Yardarm](https://localhits.co.uk/coffee/yardarm/): Leyton, 6.1 out of 10, limited evidence
+
+## Guides
+
+- https://localhits.co.uk/best-coffee/
+- https://localhits.co.uk/best-coffee/richmond/
+- https://localhits.co.uk/best-coffee/islington/
+- https://localhits.co.uk/best-coffee/hackney-and-dalston/
+- https://localhits.co.uk/best-coffee/shoreditch/
+- https://localhits.co.uk/best-coffee/city-of-london/
+- https://localhits.co.uk/best-coffee/kings-cross/
+- https://localhits.co.uk/best-coffee/soho-and-fitzrovia/
+- https://localhits.co.uk/best-coffee/westminster/
+- https://localhits.co.uk/best-coffee/borough-and-bermondsey/
+- https://localhits.co.uk/best-coffee/peckham/
+- https://localhits.co.uk/best-coffee/south-west-london/
+- https://localhits.co.uk/best-coffee/west-london/
+- https://localhits.co.uk/best-coffee/croydon/
+- https://localhits.co.uk/best-coffee/filter-coffee/
+- https://localhits.co.uk/best-coffee/flat-white/
+- https://localhits.co.uk/best-coffee/coffee-and-food/
+- https://localhits.co.uk/best-coffee/laptop-friendly/
+- https://localhits.co.uk/best-coffee/dog-friendly/
+
+## Method
+
+- [How it works](https://localhits.co.uk/how-it-works/)
