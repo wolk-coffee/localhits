@@ -49,7 +49,10 @@ dl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin:0;
 .pair{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center}.pair .rk{font-size:90px}
 footer{background:var(--aq);color:var(--k);font-size:14px}footer .w{padding-block:24px}footer p{margin:0 0 6px}
 .share{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin-top:18px}.share button{background:var(--ink);color:var(--bg)}.share a{min-height:44px;display:flex;align-items:center;font-weight:600}
+/* The text box of the huge number reaches above its line and used to cover the menu, so links under it could not be clicked. */
+.rk{pointer-events:none}nav{position:relative;z-index:2}nav a:hover{border-color:currentColor}
+.back{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;margin-bottom:18px;border-radius:12px;background:var(--k);color:#fff;font-weight:700;text-decoration:none;position:relative;z-index:2}.back:hover{text-decoration:underline}
 [hidden]{display:none!important}
 @media(max-width:860px){#home{grid-template-columns:minmax(0,1fr)}.mapc{position:static;scroll-margin-top:12px}#tomap{display:block!important}.map{height:460px}.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.hd,.row{grid-template-columns:44px minmax(0,1fr) 46px 40px;gap:8px}.hd :nth-child(2){display:none}.hd :nth-child(4){text-align:right}.row .mv{grid-column:2;grid-row:2}.row .rk,.row .sc,.row .st{grid-row:1/3}.row .rk{font-size:30px}.first .rk{font-size:52px}.row .sc{grid-column:3}.row .st{grid-column:4;width:40px}.row>div:nth-child(3){grid-column:2;grid-row:1}dl{grid-template-columns:repeat(2,minmax(0,1fr))}nav span{display:none}.tools{flex-wrap:wrap}.tools input{flex:1 1 100%}.big{gap:14px}}
-nav .logo{font:400 24px "Bagel Fat One",Figtree,Arial,sans-serif;border:0!important}@media(max-width:480px){nav .logo{flex:1 0 100%}}
+nav .logo{gap:9px;font:400 24px "Bagel Fat One",Figtree,Arial,sans-serif;border:0!important}@media(max-width:480px){nav .logo{flex:1 0 100%}}
