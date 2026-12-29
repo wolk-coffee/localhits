@@ -1,6 +1,6 @@
 # Local Hits
 
-> A weekly chart of how AI rates London's coffee shops. A sample of 100 shops, scored out of 10 on eight criteria from published reviews and guides, with sources. New chart every Tuesday. This one: 2026-12-22.
+> A weekly chart of how AI rates London's coffee shops. A sample of 100 shops, scored out of 10 on eight criteria from published reviews and guides, with sources. New chart every Tuesday. This one: 2026-12-29.
 
 ## Chart
 
@@ -72,20 +72,20 @@
 - 66. [Vertige Café](https://localhits.co.uk/coffee/vertige-cafe/): Canonbury, 7.9 out of 10, limited evidence
 - 67. [The Fields Beneath](https://localhits.co.uk/coffee/the-fields-beneath/): Kentish Town, 7.8 out of 10
 - 68. [Milk](https://localhits.co.uk/coffee/milk/): Balham, 7.8 out of 10, limited evidence
-- 69. [WOLK Coffee](https://localhits.co.uk/coffee/wolk-coffee/): Richmond, 7.8 out of 10, limited evidence
-- 70. [Algerian Coffee Stores](https://localhits.co.uk/coffee/algerian-coffee-stores/): Soho, 7.8 out of 10, limited evidence
-- 71. [Perky Blenders](https://localhits.co.uk/coffee/perky-blenders/): Walthamstow, 7.8 out of 10, limited evidence
-- 72. [Lane Eight Coffee](https://localhits.co.uk/coffee/lane-eight-coffee/): Clapham, 7.8 out of 10
-- 73. [Fee & Brown](https://localhits.co.uk/coffee/fee-and-brown/): Beckenham, 7.8 out of 10, limited evidence
-- 74. [HALFCUP](https://localhits.co.uk/coffee/halfcup/): Bloomsbury, 7.8 out of 10, limited evidence
-- 75. [Climpson & Sons](https://localhits.co.uk/coffee/climpson-and-sons/): London Fields, 7.8 out of 10
-- 76. [Foreign Exchange News](https://localhits.co.uk/coffee/foreign-exchange-news/): Bayswater, 7.8 out of 10
-- 77. [Urban Baristas](https://localhits.co.uk/coffee/urban-baristas/): Bermondsey, 7.7 out of 10, limited evidence
-- 78. [Crol & Co](https://localhits.co.uk/coffee/crol-and-co/): Bermondsey, 7.7 out of 10
-- 79. [Hagen](https://localhits.co.uk/coffee/hagen/): Richmond, 7.7 out of 10
-- 80. [Dark Arts Coffee](https://localhits.co.uk/coffee/dark-arts-coffee/): Homerton, 7.7 out of 10
-- 81. [Redemption Roasters](https://localhits.co.uk/coffee/redemption-roasters/): King's Cross, 7.7 out of 10, limited evidence
-- 82. [Origin Coffee](https://localhits.co.uk/coffee/origin-coffee/): Shoreditch, 7.7 out of 10
+- 69. [Algerian Coffee Stores](https://localhits.co.uk/coffee/algerian-coffee-stores/): Soho, 7.8 out of 10, limited evidence
+- 70. [Perky Blenders](https://localhits.co.uk/coffee/perky-blenders/): Walthamstow, 7.8 out of 10, limited evidence
+- 71. [Lane Eight Coffee](https://localhits.co.uk/coffee/lane-eight-coffee/): Clapham, 7.8 out of 10
+- 72. [Fee & Brown](https://localhits.co.uk/coffee/fee-and-brown/): Beckenham, 7.8 out of 10, limited evidence
+- 73. [HALFCUP](https://localhits.co.uk/coffee/halfcup/): Bloomsbury, 7.8 out of 10, limited evidence
+- 74. [Climpson & Sons](https://localhits.co.uk/coffee/climpson-and-sons/): London Fields, 7.8 out of 10
+- 75. [Foreign Exchange News](https://localhits.co.uk/coffee/foreign-exchange-news/): Bayswater, 7.8 out of 10
+- 76. [Urban Baristas](https://localhits.co.uk/coffee/urban-baristas/): Bermondsey, 7.7 out of 10, limited evidence
+- 77. [Crol & Co](https://localhits.co.uk/coffee/crol-and-co/): Bermondsey, 7.7 out of 10
+- 78. [Hagen](https://localhits.co.uk/coffee/hagen/): Richmond, 7.7 out of 10
+- 79. [Dark Arts Coffee](https://localhits.co.uk/coffee/dark-arts-coffee/): Homerton, 7.7 out of 10
+- 80. [Redemption Roasters](https://localhits.co.uk/coffee/redemption-roasters/): King's Cross, 7.7 out of 10, limited evidence
+- 81. [Origin Coffee](https://localhits.co.uk/coffee/origin-coffee/): Shoreditch, 7.7 out of 10
+- 82. [WOLK Coffee](https://localhits.co.uk/coffee/wolk-coffee/): Richmond, 7.7 out of 10
 - 83. [Host Cafe](https://localhits.co.uk/coffee/host-cafe/): City, 7.7 out of 10, limited evidence
 - 84. [Artisan](https://localhits.co.uk/coffee/artisan/): Ealing, 7.6 out of 10
 - 85. [Aera Coffee House](https://localhits.co.uk/coffee/aera-coffee-house/): Croydon, 7.6 out of 10
